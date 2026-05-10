@@ -4,7 +4,7 @@
 import PackageDescription
 
 let version = "5.0.5"
-let r = "https://github.com/elestyle/elepay-ios-sdk/releases/download/\(version)"
+let r = "https://github.com/elestyle/elepay-ios-sdk-next/releases/download/\(version)"
 
 let __ElepayCore = "0d34579614da1fb60637ed43f9d1ace28baf1aa913128c36f88e8b288a835e08"
 let __ElepaySDK = "e640b1817470455a8f605976abfcff2e6ee589801ac3054d9238500341e9ceb1"
